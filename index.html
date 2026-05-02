@@ -1,0 +1,24 @@
+<body>
+  <link rel="stylesheet" href="style.css">
+
+  <div class="container">
+    <h1>📝 Lista de Tarefas</h1>
+
+    <div class="input-area">
+      <input type="text" id="input-tarefa" placeholder="Digite uma tarefa">
+      <button onclick="adicionarTarefa()">Adicionar</button>
+    </div>
+
+    <p id="contador">0 tarefas</p>
+
+    <div class="filtros">
+      <button onclick="filtrar('todas')">Todas</button>
+      <button onclick="filtrar('pendentes')">Pendentes</button>
+      <button onclick="filtrar('concluidas')">Concluídas</button>
+    </div>
+
+    <ul id="lista"></ul>
+  </div>
+
+  <script src="app.js"></script>
+</body>
